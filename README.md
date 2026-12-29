@@ -13,7 +13,7 @@ Works on Android 7.0 and newer.
 
 ## How to install
 
-1. Open the link above on your phone and tap **Spendly-1.0.0.apk** to download it.
+1. Open the link above on your phone and tap the **Spendly APK** (the file ending in `.apk`) to download it.
 2. Open the downloaded file.
 3. If Android asks, allow installing apps from your browser or Files app (**Install unknown apps**).
 4. If Play Protect warns that the app is unknown, tap **More details → Install anyway**. Spendly isn't on Google Play, so Google hasn't scanned it.
@@ -28,7 +28,8 @@ Works on Android 7.0 and newer.
 - Monthly bills and income (rent, EMI, SIP, salary) with reminders and an overdue nudge
 - Investments shown on their own, kept out of your spending
 - Reports: where your money went, the last 6 months, and this month vs last month
-- 59 ready-made categories, shortcuts for things you add often
+- 25 ready-made categories, many with types to pick from (Bills → Electricity, Home → Rent)
+- Shortcuts for things you add often
 - Light and dark look
 
 ## Your data
